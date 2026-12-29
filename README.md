@@ -1,3 +1,5 @@
+<a href="https://weond.com"><img align="right" src="https://weond.com/brand/badge/runs-on-weond-dark.svg" alt="Runs on Weond"></a>
+
 # Chat Viewer
 
 A browser-based viewer for exported WhatsApp conversations. It supports `.txt` and `.zip` chat exports, participant filtering, themes, and media previews.
